@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>EventScope</RootNamespace>
+    <AssemblyName>EventScope</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>EventScope.ico</ApplicationIcon>
+    <Product>EventScope</Product>
+    <Company>EventScope</Company>
+    <Description>Search Windows Event Logs on this PC or a remote computer.</Description>
+    <Copyright>EventScope 1.0.0</Copyright>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\EventScope.Core\EventScope.Core.csproj" />
+  </ItemGroup>
+</Project>

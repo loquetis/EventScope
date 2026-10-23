@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>EventScope.Core</RootNamespace>
+    <AssemblyName>EventScope.Core</AssemblyName>
+    <Description>Query building, filtering, and export for EventScope.</Description>
+  </PropertyGroup>
+</Project>
