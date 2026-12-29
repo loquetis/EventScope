@@ -1,0 +1,87 @@
+name: Bug report
+description: Report unexpected EventScope behavior
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Search existing issues first. Do not include passwords, live credentials, or private event-log contents. For security problems, use the Security policy instead of a public issue.
+  - type: input
+    id: version
+    attributes:
+      label: EventScope version
+      description: Shown in the window title and in About EventScope.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS / platform
+      description: EventScope is a 64-bit Windows desktop app.
+      options:
+        - Windows 11 (64-bit)
+        - Windows 10 (64-bit)
+        - Other (describe in additional context)
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: How are you running EventScope?
+      options:
+        - Published EventScope.exe
+        - Built from source
+        - EventScope.exe --demo
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Log source
+      options:
+        - Local computer
+        - Remote computer
+        - Demo data (--demo)
+        - Not applicable
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the log channel, time range, filters, and any remote computer or credential options that matter. Do not paste passwords.
+      placeholder: |
+        1. Start EventScope
+        2. Select System
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, screenshots, or event XML
+      description: Paste error text or attach screenshots. Redact computer names, user names, and other private log data.
+      render: shell
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Administrator vs standard user, .NET SDK version if built from source, or anything else that helps.
+    validations:
+      required: false
