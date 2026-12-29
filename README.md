@@ -75,3 +75,8 @@ If a remote query fails, remote event log access was blocked or the credentials 
 - Alternate credentials are passed to `EventLogSession`. The password stays in the form and is not written into a preset or export.
 - There is no live tail. A search reads up to the result limit, newest first within each selected log, then keeps the newest events across those logs.
 - `--demo` never contacts the real event log service.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and open pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
