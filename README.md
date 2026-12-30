@@ -80,3 +80,7 @@ If a remote query fails, remote event log access was blocked or the credentials 
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and open pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
